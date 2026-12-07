@@ -1,2 +1,4 @@
 # No redirects currently required for this site.
 # This file exists intentionally per Cloudflare Pages convention.
+
+/blog/ccb--plumber-salem/ /blog/ccb-bcd-licensed-plumber-salem/ 301

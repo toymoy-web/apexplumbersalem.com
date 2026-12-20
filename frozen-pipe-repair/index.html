@@ -290,6 +290,11 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 <style id="post-release-mobile-service-fix">.post-release-hero-call{display:none}
 @media(max-width:600px){.pagehead .post-release-hero-call{display:block;margin:.65rem 0 1rem}.post-release-hero-call>.btn{max-inline-size:100%;min-height:44px}}
 .post-release-hero-call>.btn{background:#64172e;color:#fff}.post-release-hero-call>.btn:hover{background:#531125;color:#fff}.post-release-hero-call>.btn:focus-visible{outline:3px solid #64172e;outline-offset:3px}</style>
+<style id="early-dispatch-contained-layout">
+[data-dispatch-previous].sec {padding-block-end:0}
+[data-dispatch-next].sec {padding-block-start:clamp(1.25rem,2.1vw,1.8rem)}
+[data-dispatch-previous] #body-dispatch {max-inline-size:100%;margin-inline:0;margin-block:clamp(1.15rem,1.85vw,1.55rem) 0}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to Content</a>
@@ -366,15 +371,17 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 </div></div>
 <div class="hero-image"><img alt="Plumber connecting a copper pipe fitting" height="800" loading="lazy" src="/assets/images/frozen-pipe-repair-thawing-salem.webp" width="1920"/></div>
 
-<section class="sec leadsmart-band"><div class="wrap">
+<section class="sec leadsmart-band" data-dispatch-previous><div class="wrap">
 <section class="leadsmart-intake" id="leadsmart-intake-e1" aria-labelledby="leadsmart-intake-e1-title">
 <h2 id="leadsmart-intake-e1-title">Frozen pipes and emergency water shutoff</h2>
 <p>Tell the dispatcher whether a pipe burst, water is still flowing or you need help with the emergency water shutoff. If a line stopped flowing during a freeze, mention it when asking about frozen pipe repair; a split may only become visible as the pipe thaws.</p>
 </section>
-</div></section>
 
 <section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Want to talk through the plumbing problem?</strong><p class="body-dispatch-text">Tell us what is affected, when the problem started and the ZIP code for the job.</p></div><a class="body-dispatch-call" href="tel:+15039743329">Call (503) 974-3329</a></section>
-<section class="sec"><div class="wrap twocol">
+</div></section>
+
+
+<section class="sec" data-dispatch-next><div class="wrap twocol">
 <div>
 <div class="kick">Distinct From Burst Pipe Repair</div>
 <h2>Frozen, Not Yet Burst</h2>
